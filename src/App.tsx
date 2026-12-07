@@ -9,7 +9,7 @@ const species:Dino[] = [
  {id:'stegosaurus',name:'Stegosaurus',file:'stegosaurus.png',kind:'Herbivora',habitat:'Hutan Tropis'},
  {id:'brachiosaurus',name:'Brachiosaurus',file:'brachiosaurus.png',kind:'Herbivora',habitat:'Hutan Raksasa'},
  {id:'velociraptor',name:'Velociraptor',file:'velociraptor.png',kind:'Karnivora',habitat:'Lembah Batu'},
- {id:'ankylosaurus',name:'Ankylosaurus',file:'ankylosaurus.png',kind:'Herbivora',habitat:'Padang Rumput'},
+ {id:'ankylosaurus',name:'Ankylosaurus',file:'ankylosaurus-walk.svg',kind:'Herbivora',habitat:'Padang Rumput'},
  {id:'parasaurolophus',name:'Parasaurolophus',file:'parasaurolophus.png',kind:'Herbivora',habitat:'Hutan Tropis'},
  {id:'spinosaurus',name:'Spinosaurus',file:'spinosaurus.png',kind:'Karnivora',habitat:'Laguna'},
  {id:'pteranodon',name:'Pteranodon',file:'pteranodon.png',kind:'Pemakan ikan',habitat:'Tebing Angin'},

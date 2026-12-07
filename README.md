@@ -1,14 +1,19 @@
-# Deva Dino Zoom — Isometric Zoo Tycoon rebuild
+# Deva Dino Zoom — Isometric Rebuild (repair)
 
-## Upload ke GitHub
-1. Extract ZIP.
-2. Upload and replace `index.html`, `package.json`, and folder `src/` at repository root.
-3. Upload folder `public/` including `world/`, `dinos/`, and `deva-character.webp` (merge/replace contents, do not delete other useful assets).
-4. Commit changes to a test branch first if available; let Vercel create a Preview deployment.
+This package is intended to replace the files in the `isometric-rebuild` GitHub branch only.
 
-## Catatan implementasi
-- Kebun memakai background artwork isometrik 2.5D pre-rendered (`public/world/dino-park-isometric.png`).
-- 15 spesies menggunakan PNG karakter transparan di `public/dinos/`.
-- Dinosaurus bergerak otomatis dengan animasi CSS wander/bob. Ini prototipe gerak karakter, belum skeletal/frame-by-frame walk cycle.
-- Progress koleksi dan skor tersimpan di localStorage.
-- Penggalian memiliki 5 layer yang benar-benar tersingkir saat tombol ditekan.
+## Included
+- `src/App.tsx` — React game flow, 15-species discovery, digging, quiz, cleaning, revival, zoo and collection.
+- `src/style.css` — responsive styling and CSS motion.
+- `public/world/dino-park-isometric.png` — isometric park background.
+- `public/dinos/*.png` — 15 dinosaur character images.
+- `public/deva-character.webp` — Deva character image.
+- `index.html`, `package.json`, `tsconfig.json`, `vite.config.ts` — Vite project configuration.
+
+## Build
+`npm install`
+`npm run build`
+
+Do not merge this branch into `main` until the Preview has been checked.
+
+Note: Dinosaur movement in this version is CSS-based motion over the park scene, not skeletal/frame-by-frame character animation.

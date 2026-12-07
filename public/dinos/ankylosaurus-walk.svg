@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title desc">
+<title id="title">Ankylosaurus berjalan</title><desc id="desc">Dinosaurus kartun berjalan dengan kaki, ekor, dan badan yang bergerak.</desc>
+<style>
+@keyframes legA{0%,100%{transform:rotate(19deg)}50%{transform:rotate(-19deg)}}
+@keyframes legB{0%,100%{transform:rotate(-19deg)}50%{transform:rotate(19deg)}}
+@keyframes tail{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(10deg)}}
+@keyframes body{0%,100%{transform:translateY(1px)}50%{transform:translateY(-4px)}}
+@keyframes head{0%,100%{transform:rotate(1deg)}50%{transform:rotate(-3deg)}}
+@keyframes dust{0%{opacity:0;transform:translateX(0) scale(.6)}35%{opacity:.7}100%{opacity:0;transform:translateX(-18px) scale(1.25)}}
+.leg-a{transform-box:fill-box;transform-origin:50% 8%;animation:legA .48s ease-in-out infinite}
+.leg-b{transform-box:fill-box;transform-origin:50% 8%;animation:legB .48s ease-in-out infinite}
+.tail{transform-box:fill-box;transform-origin:100% 60%;animation:tail .8s ease-in-out infinite}
+.body{animation:body .48s ease-in-out infinite}
+.head{transform-box:fill-box;transform-origin:15% 70%;animation:head .9s ease-in-out infinite}
+.dust{animation:dust .8s ease-out infinite;transform-origin:center}
+.dust.d2{animation-delay:.4s}
+</style>
+<ellipse cx="154" cy="194" rx="118" ry="12" fill="#244d2d" opacity=".18"/>
+<g class="dust" fill="#d7b18a"><circle cx="45" cy="174" r="9"/><circle cx="29" cy="180" r="6"/><circle cx="63" cy="182" r="5"/></g><g class="dust d2" fill="#d7b18a"><circle cx="83" cy="178" r="7"/><circle cx="70" cy="185" r="4"/></g>
+<g class="tail"><path d="M83 119 Q47 105 20 127 Q7 139 14 153 Q34 160 52 145 L96 143Z" fill="#b96b2d" stroke="#70401f" stroke-width="5" stroke-linejoin="round"/><path d="M17 144 L5 132 L26 127 L36 151Z" fill="#e5b35f" stroke="#70401f" stroke-width="4"/></g>
+<g class="leg-a"><path d="M91 143 Q79 164 78 184 L68 190 L105 191 L113 184 L111 145Z" fill="#bd7437" stroke="#75431f" stroke-width="5" stroke-linejoin="round"/><path d="M72 187 Q89 181 108 188 L110 197 L66 197Z" fill="#f0bd70" stroke="#75431f" stroke-width="4"/></g>
+<g class="leg-b"><path d="M166 143 Q178 162 176 184 L167 190 L203 191 L210 183 L194 142Z" fill="#c7803d" stroke="#75431f" stroke-width="5" stroke-linejoin="round"/><path d="M166 187 Q184 181 205 188 L209 197 L164 197Z" fill="#f0bd70" stroke="#75431f" stroke-width="4"/></g>
+<g class="body"><path d="M63 104 Q82 66 143 67 Q205 65 232 105 L232 151 Q208 174 133 170 Q71 168 51 145Z" fill="#d99045" stroke="#75431f" stroke-width="6"/>
+<g fill="#ffe0a0" stroke="#8c572b" stroke-width="4"><path d="M75 101 L86 70 L105 103Z"/><path d="M111 83 L128 51 L146 85Z"/><path d="M151 81 L171 52 L186 91Z"/><path d="M190 94 L211 72 L218 111Z"/><path d="M65 130 Q77 108 92 130 Q79 151 65 130Z"/><path d="M103 132 Q119 108 134 133 Q119 154 103 132Z"/><path d="M145 133 Q161 109 176 134 Q160 155 145 133Z"/><path d="M185 130 Q200 111 215 132 Q201 151 185 130Z"/></g>
+<g fill="#f4c16e" opacity=".8"><circle cx="91" cy="115" r="5"/><circle cx="131" cy="108" r="5"/><circle cx="174" cy="111" r="5"/><circle cx="207" cy="120" r="4"/></g></g>
+<g class="leg-b"><path d="M203 140 Q218 158 216 183 L209 190 L244 191 L251 183 L235 139Z" fill="#c7803d" stroke="#75431f" stroke-width="5" stroke-linejoin="round"/><path d="M208 187 Q228 181 247 188 L250 197 L205 197Z" fill="#f0bd70" stroke="#75431f" stroke-width="4"/></g>
+<g class="leg-a"><path d="M229 135 Q243 154 243 180 L236 190 L268 191 L276 183 L260 131Z" fill="#d99045" stroke="#75431f" stroke-width="5" stroke-linejoin="round"/><path d="M235 187 Q252 181 273 188 L276 197 L232 197Z" fill="#f0bd70" stroke="#75431f" stroke-width="4"/></g>
+<g class="head"><path d="M207 91 Q224 62 263 70 Q291 77 295 104 Q291 131 267 137 L226 130 L210 119Z" fill="#e6a24f" stroke="#75431f" stroke-width="6"/><path d="M258 117 Q286 112 306 126 Q291 144 262 135Z" fill="#f4c77d" stroke="#75431f" stroke-width="4"/><circle cx="267" cy="91" r="9" fill="#fff"/><circle cx="270" cy="92" r="4.5" fill="#26394b"/><path d="M283 130 Q294 134 302 127" fill="none" stroke="#75431f" stroke-width="3" stroke-linecap="round"/><path d="M230 77 L240 59 L250 81Z" fill="#ffe0a0" stroke="#8c572b" stroke-width="3"/></g>
+</svg>

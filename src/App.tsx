@@ -43,7 +43,7 @@ function App(){
  useEffect(()=>()=>{if(celebrateTimer.current!==undefined)window.clearTimeout(celebrateTimer.current)},[]);
  useEffect(()=>{localStorage.setItem('deva-zoom-save',JSON.stringify(s))},[s]);
  const update=(patch:Partial<Save>)=>setS(v=>({...v,...patch}));
- const go=(stage:Stage)=>{if(stage==='dig'){if(celebrateTimer.current!==undefined)window.clearTimeout(celebrateTimer.current);setShowCelebrate(false);setBusy(false);setS(v=>({...initial,score:v.score,dinos:v.dinos}));}else update({stage,feedback:''});};
+ const go=(stage:Stage)=>{if(stage==='dig'){if(celebrateTimer.current!==undefined)window.clearTimeout(celebrateTimer.current);setShowCelebrate(false);setBusy(false);setS(v=>({...initial,stage:'dig',score:v.score,dinos:v.dinos}));}else update({stage,feedback:''});};
  const celebrate=(msg:string,patch:Partial<Save>)=>{setBusy(true);setShowCelebrate(true);update({...patch,celebrate:msg});if(celebrateTimer.current!==undefined)window.clearTimeout(celebrateTimer.current);const timer=window.setTimeout(()=>{setShowCelebrate(false);setBusy(false);},2100);celebrateTimer.current=timer};
  const quizKey=s.stage as keyof typeof quizzes;
  const quiz=quizzes[quizKey];
